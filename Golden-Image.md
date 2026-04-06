@@ -27,6 +27,85 @@ Cloud Nodes | RHEL 9.7 | Maximum compatibility for Podman and current developer 
 
 <span class="hljs-section" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">[customizations.kernel]</span>
 <span class="hljs-attr" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">append</span> = <span class="hljs-string" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">"fips=1"</span> 
-</code></pre><!----></div></div></div><!----><!----><!----></code-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element><h3 data-path-to-node="14" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">5. Why we keep 10.1 and 9.7 separate but linked</h3><ul data-path-to-node="15" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="15,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="15,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">RHEL 10.1 (The Shield):</b> We use this for the <b data-path-to-node="15,0,0" data-index-in-node="44" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">VIP and Gateway</b> to handle the "Unseen" part of the project.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="15,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="15,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">RHEL 9.7 (The Workspace):</b> This is where we do our <b data-path-to-node="15,1,0" data-index-in-node="50" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Certification learning</b>. Most current exams are still aligned with RHEL 9 logic.</p></li></ul><h3 data-path-to-node="16" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">6. The Production Standard Move</h3><p data-path-to-node="17" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">To make this truly <b data-path-to-node="17" data-index-in-node="19" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">OpenShift-like</b>, we should store these Blueprints in a <b data-path-to-node="17" data-index-in-node="73" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Git Repository</b>. A change in Git triggers a new build, and we deploy the new image to our "Dark" nodes.</p></body></html><!--EndFragment-->
+</code></pre><!----></div></div></div><!----><!----><!----></code-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element><h3 data-path-to-node="14" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">5. Why we keep 10.1 and 9.7 separate but linked</h3><ul data-path-to-node="15" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="15,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="15,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">RHEL 10.1 (The Shield):</b> We use this for the <b data-path-to-node="15,0,0" data-index-in-node="44" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">VIP and Gateway</b> to handle the "Unseen" part of the project.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="15,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="15,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">RHEL 9.7 (The Workspace):</b> This is where we do our <b data-path-to-node="15,1,0" data-index-in-node="50" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Certification learning</b>. Most current exams are still aligned with RHEL 9 logic.</p></li></ul><h3 data-path-to-node="16" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">6. The Production Standard Move</h3><p data-path-to-node="17" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">To make this truly <b data-path-to-node="17" data-index-in-node="19" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">OpenShift-like</b>, we should store these Blueprints in a <b data-path-to-node="17" data-index-in-node="73" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Git Repository</b>. A change in Git triggers a new build, and we deploy the new image to our "Dark" nodes.</p></body></html>
+By using a Single Blueprint approach, we ensure that the "DNA" of our environment—the FIPS hardening, the SSH keys, and the identity logic—is consistent across both versions.
+
+1. The "Dual-Version" Blueprint Strategy
+We don't need to reinvent the wheel for RHEL 9.7 vs. 10.1. We can treat them as Target Distros of the same logic.
+
+RHEL 10.1 (Infrastructure/Gateways): We use this for our "Dark" management layer. It is the first version to support "Image Mode" (bootc) natively, which is the closest experience to OpenShift.
+
+Rocky 9 / RHEL 9.7 (Cloud/App Nodes): We keep this for our daily driver. It is stable, widely supported for current certifications, and perfectly compatible with the Ansible automation we already have.
+
+2. Updating our defaults/main.yml for Generics
+We should modify our existing variable structure to handle both versions dynamically. This allows us to switch between a RHEL 10.1 Infra build and a Rocky 9 Cloud build just by changing the tos_variant.
+
+YAML
+# -------------------------------------------------------------------------
+# PROJECT DARKWEB: GLOBAL DEFAULTS
+# -------------------------------------------------------------------------
+
+# Version Switching (The "Cloud" vs "Infra" Toggle)
+# Set this to '10.1' for Infrastructure or '9.7' for Cloud nodes
+tos_variant: "{{ lookup('env', 'OS_VERSION') | default('9.7', true) }}"
+
+# Dynamic ISO Selection based on Version
+iso_path: >-
+  {{ 
+    '/var/lib/libvirt/images/rhel-10.1-x86_64-dvd.iso' if tos_variant == '10.1' 
+    else '/var/lib/libvirt/images/Rocky-9-latest-x86_64-dvd.iso' 
+  }}
+
+# Generic Infrastructure Placeholders (Sanitized for Acme/Example)
+cloud_zone: "{{ lookup('env', 'cloud_zone') | default('example.lan', true) }}"
+cluster_domain: "{{ lookup('env', 'cluster_domain') | default('acme.com', true) }}"
+
+# Resource Scaling (Cloud nodes need more RAM than Infra Gateways)
+tram_size: >-
+  {{ 
+    8192 if 'cloud_nodes' in group_names 
+    else 4096 
+  }}
+3. The "Image Mode" Transition (RHEL 10.1)
+To get that OpenShift feel for our infrastructure, we should look at RHEL 10's bootc. Instead of doing a virt-install every time, we build a Containerfile. This is the ultimate "Production Standard" for immutable systems.
+
+Example Containerfile for our Infra Gold Image:
+
+Dockerfile
+FROM registry.redhat.io/rhel10/rhel-bootc:latest
+
+# 1. Bake in our Secure Environment
+RUN dnf -y install sssd krb5-workstation cockpit && \
+    update-crypto-policies --set FIPS:AD-SUPPORT && \
+    dnf clean all
+
+# 2. Add our SSH Key (Generic Placeholder)
+COPY files/id_rsa.pub /usr/etc/ssh/authorized_keys.d/core
+4. Integration with our Existing Role
+We can keep our 00_create_golden.yml and 01_wait_for_shutdown.yml, but we should add a conditional.
+
+For Rocky 9.x: We continue using our current Kickstart + virt-install method.
+
+For RHEL 10.1: We start testing the bootc-image-builder, which outputs a .qcow2 directly from a container image.
+
+Why this helps our Goal:
+Reduced Toil: We update a single text file (Containerfile or Blueprint) to roll out security patches to the whole "DarkWeb."
+
+Solar Ready: RHEL 10's kernel is significantly more efficient at handling "idle" states for modern mini-PC processors (like the N100).
+
+Certifications: By running both, we learn the "Old Way" (Kickstart/Ansible) for current exams and the "New Way" (Image Mode) for future-proofing our career.
+
+Should we update our 00_create_golden.yml to support the RHEL 10.1 ISO, or would we like to start drafting the generic Kickstart that works for both Rocky and RHEL?
+
+Efficiency Tip:
+Since we are aiming for a solar-powered lab, we should ensure our Gold Image has the powertop and tuned packages installed. These allow us to set a "laptop" or "low-power" profile on our mini-PCs, which can save 5-10W per node—critical for keeping our battery bank alive overnight.
+
+Smart Plug with Energy Monitoring: We can use these to track the actual "Wattage at the wall" for our nodes.
+
+DC-to-DC Voltage Regulator: If we move to direct solar/battery power, these prevent power spikes from killing our N100 nodes.
+<!--EndFragment-->
+
+
+
 </body>
 </html>
